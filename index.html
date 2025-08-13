@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lấy UDID iPhone</title>
+  <style>
+    body {font-family: system-ui, sans-serif; margin: 24px; line-height: 1.5}
+    a.btn {display:inline-block; padding:12px 18px; border:1px solid #ccc; border-radius:10px; text-decoration:none}
+    .mono {font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}
+  </style>
+</head>
+<body>
+  <h1>Lấy UDID</h1>
+  <div id="result"></div>
+  <p>Nếu chưa có kết quả, hãy mở trang này bằng <b>Safari</b> trên iPhone/iPad, nhấn cài profile tạm bên dưới, làm theo hướng dẫn. Sau khi cài xong, bạn sẽ được tự động chuyển về đây kèm UDID.</p>
+  <p><a class="btn" href="/get-udid.mobileconfig">Cài profile lấy UDID</a></p>
+
+  <script>
+    const p = new URLSearchParams(location.search);
+    const udid = p.get('udid');
+    const name = p.get('device') || '';
+    const product = p.get('product') || '';
+    const ver = p.get('version') || '';
+    if (udid) {
+      document.getElementById('result').innerHTML = `
+        <h2>UDID của bạn</h2>
+        <p class="mono" style="font-size:20px"><b>${udid}</b></p>
+        <p>Thiết bị: ${name || '-'} — ${product || '-'} — iOS ${ver || '-'}</p>
+        <p>Vào Cài đặt → Cài đặt chung → VPN & Quản lý thiết bị để <b>xóa</b> profile tạm nếu muốn.</p>
+        <hr>
+      `;
+    }
+  </script>
+</body>
+</html>

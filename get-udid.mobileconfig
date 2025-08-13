@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <dict>
+    <key>URL</key>
+    <string>https://hoangnamdd.vercel.app/api/retrieve</string>
+    <key>DeviceAttributes</key>
+    <array>
+      <string>UDID</string>
+      <string>DEVICE_NAME</string>
+      <string>PRODUCT</string>
+      <string>VERSION</string>
+      <string>SERIAL</string>
+      <string>IMEI</string>
+      <string>ICCID</string>
+    </array>
+    <key>Challenge</key>
+    <string>optional-challenge-string</string>
+  </dict>
+
+  <key>PayloadOrganization</key>
+  <string>Your Org</string>
+  <key>PayloadDisplayName</key>
+  <string>Profile Service</string>
+  <key>PayloadDescription</key>
+  <string>Profile tạm để đọc UDID, có thể xoá sau khi xem UDID.</string>
+  <key>PayloadIdentifier</key>
+  <string>com.yourorg.udid</string>
+  <key>PayloadUUID</key>
+  <string>00000000-0000-4000-A000-000000000001</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+  <key>PayloadType</key>
+  <string>Profile Service</string>
+</dict>
+</plist>
